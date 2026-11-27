@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>hunterly - Job Search Contact Finder for Chrome on Windows</title>
+<meta name="description" content="hunterly is a Chrome side-panel extension with a local backend that finds and verifies hiring-manager emails, drafts outreach with a local LLM, and tracks your follow-ups on Windows.">
+<meta name="keywords" content="chrome-extension, email-finder, fastapi, hacktoberfest, job-hunting, job-search, linkedin, local-first, ollama, open-source, outreach, python, sqlite">
+<meta name="author" content="hunterly contributors">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#7c3aed">
+<link rel="canonical" href="https://github.com/sanadalbadry/hunterly">
+<meta property="og:type" content="website">
+<meta property="og:title" content="hunterly - Job Search Contact Finder for Chrome on Windows">
+<meta property="og:description" content="Find and verify hiring-manager emails, draft outreach with a local LLM, and track follow-ups. Chrome side-panel extension plus a local backend. Local-first and open source.">
+<meta property="og:url" content="https://github.com/sanadalbadry/hunterly">
+<meta property="og:site_name" content="hunterly">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="hunterly - Job Search Contact Finder for Chrome on Windows">
+<meta name="twitter:description" content="Find and verify hiring-manager emails, draft outreach with a local LLM, and track follow-ups. Local-first Chrome extension for job seekers.">
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; padding: 0; }
+  h1, h2, h3 { line-height: 1.25; }
+  p, li { font-size: 17px; }
+  a { color: #7c3aed; }
+  ul, ol { padding-left: 22px; }
+  li { margin-bottom: 10px; }
+  @media (max-width: 600px) {
+    h1 { font-size: 30px !important; }
+    h2 { font-size: 23px !important; }
+    p, li { font-size: 16px !important; }
+  }
+</style>
+</head>
+<body style="margin:0;padding:0;background:#f5f7fb;color:#1f2937;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased;">
+
+<main style="max-width:840px;margin:0 auto;padding:40px 20px 72px;">
+
+  <h1 style="font-size:38px;font-weight:800;margin:0 0 18px;letter-spacing:-0.5px;color:#111827;">🎯 hunterly - Find Hiring Managers, Send Better Emails</h1>
+
+  <p style="margin:0 0 26px;color:#374151;">hunterly is a Chrome side-panel extension with a local backend that helps you find and verify hiring-manager emails, drafts your outreach with a local language model, and keeps your follow-ups organized in one place. Everything runs on your own Windows computer, so your job search stays private.</p>
+
+  <p style="margin:0 0 14px;">
+    <a href="https://github.com/sanadalbadry/hunterly" style="display:inline-block;background:linear-gradient(135deg,#7c3aed,#ec4899);color:#ffffff;text-decoration:none;font-weight:700;font-size:18px;padding:16px 32px;border-radius:999px;box-shadow:0 10px 24px rgba(124,58,237,0.30);">⬇️ Get hunterly for Windows</a>
+  </p>
+
+  <p style="margin:0 0 36px;color:#6b7280;font-size:15px;">Visit this link to download the application.</p>
+
+  <h2 style="font-size:27px;font-weight:700;margin:44px 0 16px;color:#111827;">🚀 What hunterly Does</h2>
+
+  <p style="margin:0 0 18px;color:#374151;">Applying for jobs usually means guessing at email addresses, rewriting the same message dozens of times, and forgetting who you already contacted. hunterly handles those three problems from a small panel that sits beside the web page you are already reading.</p>
+
+  <ul style="margin:0 0 22px;color:#374151;">
+    <li><strong style="color:#111827;">Finds hiring-manager emails.</strong> Uses the job posting and company details in front of you to look up likely contacts, so you are not sending messages into an empty inbox.</li>
+    <li><strong style="color:#111827;">Verifies before you send.</strong> Each address is checked so you can see which ones look reliable, which saves you from bounced emails and wasted effort.</li>
+    <li><strong style="color:#111827;">Drafts outreach with a local AI model.</strong> A language model running on your own machine writes a first draft of the message, which you can edit freely before sending.</li>
+    <li><strong style="color:#111827;">Tracks your follow-ups.</strong> Every person you contact is stored in a local database, so you always know who replied, who went quiet, and who needs a nudge.</li>
+    <li><strong style="color:#111827;">Keeps your information private.</strong> Your contacts, drafts, and notes stay on your computer rather than being uploaded to a company server.</li>
+    <li><strong style="color:#111827;">Lives in the side panel.</strong> It sits next to the page inside Chrome, so you never have to juggle a second window while reading a job listing.</li>
+  </ul>
+
+  <h2 style="font-size:27px;font-weight:700;margin:44px 0 16px;color:#111827;">📥 Download and Setup</h2>
+
+  <p style="margin:0 0 18px;color:#374151;">Getting hunterly onto your Windows computer takes one step. Visit this link to download the application.</p>
+
+  <p style="margin:0 0 22px;">
+    <a href="https://github.com/sanadalbadry/hunterly" style="display:inline-block;background:linear-gradient(135deg,#0ea5e9,#22c55e);color:#ffffff;text-decoration:none;font-weight:700;font-size:18px;padding:16px 32px;border-radius:999px;box-shadow:0 10px 24px rgba(14,165,233,0.28);">📦 Download hunterly</a>
+  </p>
+
+  <p style="margin:0 0 18px;color:#374151;">When the download finishes, keep the file somewhere easy to find again, such as your Downloads folder. Put it in a permanent location like <em style="color:#111827;">C:\Users\YourName\hunterly</em> if you plan to use it regularly, because the application stores its data next to where it lives.</p>
+
+  <h2 style="font-size:27px;font-weight:700;margin:44px 0 16px;color:#111827;">🧩 Before You Start</h2>
+
+  <p style="margin:0 0 18px;color:#374151;">A few basics make the first run much smoother. None of these require you to write code or use a command line.</p>
+
+  <ul style="margin:0 0 22px;color:#374151;">
+    <li>A Windows 10 or Windows 11 computer with a few gigabytes of free disk space for the application and its local database.</li>
+    <li>Google Chrome installed, since the contact finder appears as a side panel inside the browser.</li>
+    <li>A stable internet connection for the first download and for looking up company information.</li>
+    <li>A local AI model installed through Ollama on your machine, which is what powers the message drafting. The hunterly project page explains the currently supported model.</li>
+  </ul>
+
+  <h2 style="font-size:27px;font-weight:700;margin:44px 0 16px;color:#111827;">🖥️ Your First Run</h2>
+
+  <ol style="margin:0 0 22px;color:#374151;">
+    <li>Open the folder where you saved hunterly and start the application the same way you would start any other program on Windows.</li>
+    <li>Leave the small background window open. It is the local service that stores your contacts and answers requests from the browser panel. Closing it stops the extension from working until you start it again.</li>
+    <li>In Chrome, open the side panel and choose hunterly so the contact finder appears beside the page.</li>
+    <li>Open a job posting on a company careers page or a professional networking site, then let hunterly read the role and company name.</li>
+    <li>Review the suggested contacts, check the verification marks, and pick the person you want to write to.</li>
+    <li>Generate a draft, edit it in your own voice, and save it to your tracker so the follow-up reminder is recorded.</li>
+  </ol>
+
+  <h2 style="font-size:27px;font-weight:700;margin:44px 0 16px;color:#111827;">✨ A Typical Week With hunterly</h2>
+
+  <p style="margin:0 0 18px;color:#374151;">Most people use hunterly in short bursts rather than all day. A realistic rhythm looks like this:</p>
+
+  <ul style="margin:0 0 22px;color:#374151;">
+    <li><strong style="color:#111827;">Morning:</strong> open five or six saved job postings, pull the contacts for each one, and save the best two people per role.</li>
+    <li><strong style="color:#111827;">Midday:</strong> generate draft messages for the roles you care about most, then rewrite the opening line so it sounds like you rather than a template.</li>
+    <li><strong style="color:#111827;">Afternoon:</strong> send your messages and mark them in the tracker so nothing slips.</li>
+    <li><strong style="color:#111827;">End of week:</strong> open the follow-up list and send a short, friendly nudge to anyone who has not replied in a week.</li>
+  </ul>
+
+  <h2 style="font-size:27px;font-weight:700;margin:44px 0 16px;color:#111827;">🔒 Privacy and Local-First Design</h2>
+
+  <p style="margin:0 0 18px;color:#374151;">hunterly is built around a local-first idea: the useful parts run on your computer. Your contact list lives in a small database file on your own hard drive. Your message drafts are produced by a model running on your own machine. When you want a backup, you copy that file like any other document. When you want to start fresh, you remove it. Nothing about your job search is locked inside an account you cannot export.</p>
+
+  <h2 style="font-size:27px;font-weight:700;margin:44px 0 16px;color:#111827;">🛠️ Troubleshooting</h2>
+
+  <ul style="margin:0 0 22px;color:#374151;">
+    <li><strong style="color:#111827;">The side panel shows nothing.</strong> The local background service is most likely closed. Start hunterly again and reload the page in Chrome.</li>
+    <li><strong style="color:#111827;">Drafts never appear.</strong> The local AI model is probably not running. Open Ollama, confirm a model is installed, and try generating again.</li>
+    <li><strong style="color:#111827;">Contact results look thin.</strong> Some job posts include very little company detail. Filling in the company name by hand before searching usually improves the results.</li>
+    <li><strong style="color:#111827;">Follow-ups disappeared.</strong> Confirm you are opening the same copy of the application in the same folder as before, since the database is stored alongside it.</li>
+    <li><strong style="color:#111827;">Chrome will not keep the extension.</strong> Check that the browser is fully up to date, then restart Chrome and open the side panel again.</li>
+  </ul>
+
+  <h2 style="font-size:27px;font-weight:700;margin:44px 0 16px;color:#111827;">❓ Common Questions</h2>
+
+  <p style="margin:0 0 12px;color:#374151;"><strong style="color:#111827;">Do I need to know how to code?</strong> No. The download and setup are meant for everyday Windows users. The technical parts happen on their own in the background.</p>
+
+  <p style="margin:0 0 12px;color:#374151;"><strong style="color:#111827;">Does it send emails for me?</strong> No. hunterly prepares the contact and the draft, and you review and send the message yourself, so you stay in full control of what leaves your account.</p>
+
+  <p style="margin:0 0 12px;color:#374151;"><strong style="color:#111827;">Will my data be uploaded anywhere?</strong> Contacts, drafts, and follow-up records are kept locally. Your computer stays the home for your job search history.</p>
+
+  <p style="margin:0 0 12px;color:#374151;"><strong style="color:#111827;">Is it really free?</strong> Yes. hunterly is open source and free to use, and you can read every part of how it works.</p>
+
+  <h2 style="font-size:27px;font-weight:700;margin:44px 0 16px;color:#111827;">🤝 Join the Community</h2>
+
+  <p style="margin:0 0 18px;color:#374151;">hunterly is an open-source project that welcomes first-time contributors, including during Hacktoberfest. If you spot a bug, want a new feature, or have a suggestion for making the setup easier for non-technical users, open an issue on the project page. Ideas, screenshots, and plain-language feedback are just as valuable as code.</p>
+
+  <p style="margin:0 0 0;color:#374151;">Visit this link to download the application: <a href="https://github.com/sanadalbadry/hunterly" style="font-weight:600;text-decoration:none;border-bottom:2px solid #ec4899;">https://github.com/sanadalbadry/hunterly</a></p>
+
+</main>
+
+</body>
+</html>
